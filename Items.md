@@ -22,3 +22,15 @@ Gladius is a Medieval-Esque Weapon, that shoots a cannonball after some time of 
 
 ***
 ## Dark Bramble
+
+***
+## Occidere
+
+***
+## Book of Bill Variants
+
+> Default
+
+> Golden
+
+> Silver
