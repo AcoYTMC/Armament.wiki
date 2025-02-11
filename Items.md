@@ -28,9 +28,10 @@ Gladius is a Medieval-Esque Weapon, that shoots a cannonball after some time of 
 
 ***
 ## Book of Bill Variants
-
-> Default
-
-> Golden
-
-> Silver
+The Book of Bill has three variants, red, golden, and silver
+### Red
+The Red Book of Bill's ability is that of launching you into the air, and then giving you invisibility and slow falling
+### Golden
+The Golden Book of Bill's ability is to put you into spectator mode for eight seconds.
+### Silver
+The Silver Book of Bill is probably the most interesting of the three. The Silver book of bill put's any player's who are currently in spectator, and online, into survival, unless they match Mythorical+'s username.
