@@ -3,9 +3,9 @@ Some of which include:
 - [Gladius](https://github.com/AcoYTMC/Armament/wiki/Items#gladius)
 - [Starry Night](https://github.com/AcoYTMC/Armament/wiki/Items#starry-night)
 - [Dark Bramble](https://github.com/AcoYTMC/Armament/wiki/Items#dark-bramble) (In Progress)
-- Occidere (Exclusive Weapon)
-- Book of Bill Variants
-  - Normal Book of Bill
+- [Occidere](https://github.com/AcoYTMC/Armament/wiki/Items/#occidere) (Exclusive Weapon)
+- [Book of Bill Variants](https://github.com/AcoYTMC/Armament/wiki/Items/#book-of-bill-variants)
+  - Normal/Red Book of Bill
   - Golden Book of Bill
   - Silver Book of Bill
 - Astral Spyglass
@@ -29,7 +29,7 @@ Gladius is a Medieval-Esque Weapon, that shoots a cannonball after some time of 
 ***
 ## Book of Bill Variants
 The Book of Bill has three variants, red, golden, and silver
-### Red
+### Normal/Red
 The Red Book of Bill's ability is that of launching you into the air, and then giving you invisibility and slow falling
 ### Golden
 The Golden Book of Bill's ability is to put you into spectator mode for eight seconds.
